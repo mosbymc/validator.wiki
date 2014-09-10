@@ -5,12 +5,7 @@ When an input fails validation, an error message is displayed to alert the user 
 
 ***
 
-##**Custom validation rules and callback functions:**
-**Custom validation rules**
-
-To add custom validation rules to an input, use the “data-customrules” attribute. This works the same way as the data-type attribute; it take a comma delimited list of custom validation function names, without the open/close parens, and tests the input against them. When calling the custom rule functions, three parameters will be passed to the function. The first is the input currently being tested wrapped in a JQuery object. It does not need to be used or returned, but if your custom function is generic enough to be used on multiple inputs, then you can use the object without having to make a custom rule for each input. The second parameter is an object that represents the current state of validation for that input. Nothing needs or should be done with this parameter save returning it through the callback function. The last parameter is the callback function. 
-After your custom rule tests the input, use the callback function to return to the validator. The callback function takes two parameters. The first parameter should be an object specifying if the input passed the validation rule, and if not what the error message to be displayed is. It can optionally take in a width parameter if you want to change it from its default value. If the input passed the custom validation rule, no message or width is required. The second parameter is a validation state for the input that was passed into your custom rule. See the image below for the structure and fields of the validation object and how to use the callback function.
- 
+##**Custom validation rules and callback functions:** 
 
 **Call before validation function**
 
