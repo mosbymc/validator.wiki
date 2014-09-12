@@ -1,4 +1,4 @@
-**Input Character Filters:**
+**Input Character Filters**
 
 If you would like to restrict the type of characters a user can type into an input, add a class called "restrictInput" and a data-attribute called "data-inputtype" to the input element. The possible values are: numeric, nonNumeric, alphaNumeric, printable, and printableNonNumeric. Multiple restriction types can be use in conjunction if delimited by comma. 
 
