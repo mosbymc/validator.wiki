@@ -10,5 +10,6 @@ Because validator.js uses callbacks for user defined validation rules, it is abl
 When an input fails validation, an error message is displayed to alert the user to the problem. Standard error message divs are displayed as a fixed position element so it will not affect the layout of the dom when placed. However, there are several options available for how and where to display the error messages, so if the default display doesn't work well on your website, you can try one of the other display methods.
 
 
-Continue to: [Validator Initilization](https://github.com/mosbymc/validator/wiki/Validator-Initilization)
+
+**Continue to: [Validator Initilization](https://github.com/mosbymc/validator/wiki/Validator-Initilization)**
 
