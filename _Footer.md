@@ -1,1 +1,0 @@
-Continue to: [Validator Initilization](https://github.com/mosbymc/validator/wiki/Validator-Initilization)
