@@ -6,4 +6,5 @@ When initialized, the validator listens for the click events on buttons for form
 If you would like to have the validator listen for a different event for input validation, simply pass in an array of the events to the init function. For instance, to make the validator listen for the change event, the initialize function would be called as: `validator().init([“change”]);`
 
 
-Continue to: [Basic Usage](https://github.com/mosbymc/validator/wiki/Basic-Usage)
+
+**Continue to: [Basic Usage](https://github.com/mosbymc/validator/wiki/Basic-Usage)**
