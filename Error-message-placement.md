@@ -18,3 +18,6 @@ This functionality can also be used to change the location of the error message 
 **Offsetting error messages**
 
 By default, the error message div is placed 5 pixels away from whatever element it is displayed on.  To adjust the offset, add an attribute called “data-offset” to the input. The value should be the number of pixels you want to offset the div from the element where the error message div is being displayed. All subsequent error message divs for that input will continue to be displayed with that offset.
+
+
+Continue to: **[Help Text](https://github.com/mosbymc/validator/wiki/Help-text)**
