@@ -16,3 +16,6 @@ You can also group all the errors in a statically placed div next to each input 
 **Group by form**
 
 If you would like to group all the errors in a div rather than display them next to each input, you need to make a container element for the error messages. You can place the container anywhere on the page and style it however you like. The parent form needs an added class called “data-grouperrors” with the value set to the id of the error container.  By default, only the error messages are moved into the group container, so to indicate which error belongs to which input, each input should have an attribute called “data-errorprefix”, the value of which will the prepended to the error message and can be used to tie each error message to the input it’s referring to.
+
+
+Continue to: **[Error Message Placement](https://github.com/mosbymc/validator/wiki/Error-message-placement)**
