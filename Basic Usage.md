@@ -32,3 +32,6 @@ Validating a single input is similar to validating a form, except all attributes
 `<input type="text" id="name" data-type="name" class="inputValidate"/>`
 
 The input also requires the same data-type attribute as a form input requires and it is used in the same way. Supply a comma delimited list of the validation rules to test against, and on each input event for that element, it will be tested against whichever rules were specified. If multiple validation rules are specified, beyond required, and the input fails several of them, the error messages for each failed rule will be displayed.
+
+
+Continue to: **[Error Message Display Options](https://github.com/mosbymc/validator/wiki/Error-message-display-options)**
