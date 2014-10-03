@@ -7,3 +7,17 @@ The validator will listen for the keypress event on that input and restrict or a
 
 
     <input type="text" id="zip" data-type="zip" class="restrictInput" data-inputType="alphaNumeric"/>
+
+## Input types
+
+**numeric**
+
+**nonNumeric**
+
+**alphaNumeric**
+
+**nonAlphaNumeric**
+
+**printable**
+
+**printableNonNumeric**
