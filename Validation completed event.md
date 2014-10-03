@@ -1,6 +1,6 @@
 After validation has completed on a form or input, regardless of the status, a validation event is fired to notify the developer that validation has finished. The event contains data on which form/input was validated, whether the form/input passed or failed validation, the number of failed inputs, the number of validation rules that were tested, the total number of validation rules for the form/input, and the time of validation.
 
-In the HTML file included with this repository, I am listening for the validation event like so:
+To use the validation completed event, set up a listener for an event of type "validated". In the HTML file included with this repository, I am listening for the validation event like so:
 
     $(document).on("validated", function(e, eventData) {
        if (eventData.element === "fieldValidate3") {
