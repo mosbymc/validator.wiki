@@ -5,11 +5,15 @@ By default, all error messages will be displayed all the time next to the inputs
 **Hover**
 
 To make the error message only display when hovering over a specific input, add a class to the parent element  for form validation or the individual input for input validation called “hover”. This will hide the error message div when not hovering over an input that failed validation.
+
+    <fieldset id="form1" class="formValidate hover" data-formaction="submitThisForm">
  
  
 **Group by input**
 
 You can also group all the errors in a statically placed div next to each input rather than have fixed positioned divs that “stack” out from the input in whatever direction is specified. To group errors by input, add a class to the parent container for form validation or the input for single input validation called “groupByInput”.
+
+    <fieldset id="form1" class="formValidate groupByInput" data-formaction="submitThisForm">
  
  
 
