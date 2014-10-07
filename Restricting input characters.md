@@ -10,14 +10,22 @@ The validator will listen for the keypress event on that input and restrict or a
 
 ### Input types
 
-**numeric**
+**numeric:** - Any number, decimal, comma, or minus sign is allowed.
 
-**nonNumeric**
+**integer:** - Any number, comma, or minus sign is allowed.
 
-**alphaNumeric**
+**positiveInt:** - Any number or comma is allowed.
 
-**nonAlphaNumeric**
+**nonNumeric:** - Any non-number is allowed.
 
-**printable**
+**alphaNumeric:** - All english uppercase and lowercase characters and numbers are allowed.
 
-**printableNonNumeric**
+**nonAlphaNumeric:** - All special characters are allowed.
+
+**printable:** - All printable characters are allowed.
+
+**printableNonNumeric:** - All printable characters with the exception of numbers are allowed.
+
+**shortDate:** - All numbers, hyphen, decimal, and backslash are allowed.
+
+**longDate:** - All english uppercase and lowercase characters, numbers, decimal, and comma are allowed.
