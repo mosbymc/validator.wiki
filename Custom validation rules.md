@@ -14,3 +14,5 @@ After your custom rule tests the input, use the callback function to return to t
 		    	callback({ valid: true }, vState);
 		    }
 		}
+
+Continue to: **[Restricting character input](https://github.com/mosbymc/validator/wiki/Restricting-input-characters)**
