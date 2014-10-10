@@ -21,3 +21,5 @@ validator.js has an internal library of predefined validation rules. These are a
 **url:** Returns true if the value has the same structure as a basic url.
 
 **password:** Returns true if value has at least one uppercase letter, one lower case letter, and one digit, and is a minimum of eight characters.
+
+Continue to: **[Custom validation rules](https://github.com/mosbymc/validator/wiki/Custom-validation-rules)**
