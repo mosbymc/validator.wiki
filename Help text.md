@@ -6,3 +6,5 @@ If you would like help text to display for your input when a user focuses on it,
     <input type="text" id="password" data-type="password"/>
 
 Help text is also be affected by the data-location attribute, data-displayon attribute, and the data-offsetwidth and data-offsetheight attributes of the input. So if error messages are displayed on the bottom of the input with a width offset of 20 pixels, the help text will be as well. Note that the span should be hidden from view when the page loads, so adding the “hideMessage” class is necessary in addition to the “helpText” class. This needs to be done by the developer because while the validator could hide the spans on the page when it loads, any dynamically added spans, including those from different views, will not be hidden since the validator is only initialized once.
+
+Continue to: **[Additional Options](https://github.com/mosbymc/validator/wiki/Additonal-options)**
