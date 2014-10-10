@@ -11,3 +11,5 @@ The callback function takes three parameters when you’re ready to return to th
 				alert("Call before validating");
 				callback(true, form, options);
 		}
+
+Continue to: **[Validation completed event](https://github.com/mosbymc/validator/wiki/Validation-completed-event)**
