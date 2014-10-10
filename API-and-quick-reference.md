@@ -1,3 +1,14 @@
+####Public functions
+**validator().init()** - [Initializing the validator](https://github.com/mosbymc/validator/wiki/Validator-Initilization)
+
+**validator().removeErrors()** - [Removing error message programmatically](https://github.com/mosbymc/validator/wiki/Additonal-options)
+
+**validator().validate()** - [Public validation hook](https://github.com/mosbymc/validator/wiki/Public-validation-hook)
+
+
+***
+
+
 ####[Predefined Validation Rules](https://github.com/mosbymc/validator/wiki/Predefined-validation-rules)
 **data-requiredfield:** Returns true if the field is a non-empty string.
 
