@@ -13,3 +13,5 @@ To use the validation completed event, set up a listener for an event of type "v
           validator().validationHook("fieldValidate5");
        }
     });
+
+Continue to: **[Public validation hook](https://github.com/mosbymc/validator/wiki/Public-validation-hook)**
