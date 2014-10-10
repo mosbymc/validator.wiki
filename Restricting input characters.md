@@ -29,3 +29,5 @@ The validator will listen for the keypress event on that input and restrict or a
 **shortDate:** - All numbers, hyphen, decimal, and backslash are allowed.
 
 **longDate:** - All english uppercase and lowercase characters, numbers, decimal, and comma are allowed.
+
+Continue to: **[CSS validation classes](https://github.com/mosbymc/validator/wiki/CSS-validation-classes)**
