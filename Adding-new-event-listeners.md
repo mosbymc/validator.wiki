@@ -6,3 +6,5 @@ The example above will wire up the validator to listen for the change event on i
 
 ## Configuring the input
 Also by default, all inputs with the 'inputValidate' class will be validated on the input event. To make the input be validated on one of the other events you passed into the validator initialization, add an attribute called 'data-validateon' and give it a value of the event type you want it to be validated on. Using the "change" event passed into the validator above, to make an input be validated on the change event, you'd simply add: `data-validateon="change"` to the element.
+
+Continue to: **[Call before validation function](https://github.com/mosbymc/validator/wiki/Call-before-validation-function)**
