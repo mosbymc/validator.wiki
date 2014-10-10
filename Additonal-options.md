@@ -21,3 +21,6 @@ By default, the validator will remove all error messages each time an input is v
 Otherwise, you can pass in the id of the form or input element you want the validator to remove the errors from.
 
     validator().removeErrors("form1");
+
+
+Continue to: **[Adding new event listeners](https://github.com/mosbymc/validator/wiki/Adding-new-event-listeners)**
