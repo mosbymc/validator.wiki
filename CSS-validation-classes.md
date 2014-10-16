@@ -11,7 +11,7 @@ Below are the list of the classes contained in the validator.css file.
 
 **.hideMessage** - Used for hiding all fixed error containers - help text and basic error message divs.
 
-**.showMEssage** - Reverse of the .hideMessage class.
+**.showMessage** - Reverse of the .hideMessage class.
 
 **.hideGroupedErrors** - This style is used by the validator when when the "data-grouperrors" attribute has been used to group the error messages at the form level. It should initially be added by the developer on the div container where the error messages will be added.
 
