@@ -10,7 +10,7 @@
 
 
 ####[Predefined Validation Rules](https://github.com/mosbymc/validator/wiki/Predefined-validation-rules)
-**data-requiredfield:** Returns true if the field is a non-empty string.
+**data-required:** Returns true if the field is a non-empty string for drop-downs and text inputs. Returns true if a value has been selected for radio button groups.
 
 **email:** Returns true if the string entered has the general structure of an email.
 
