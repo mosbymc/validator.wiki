@@ -12,9 +12,11 @@ The action button on the form will need a data-attribute called “data-form”.
 
 `<input type="submit" id="groupSubmit" value="Submit" data-form="groupValidate1"/>`
  
-Any inputs inside the parent element that should be validated against the validator’s [internal library of validation rules](https://github.com/mosbymc/validator/wiki/Predefined-validation-rules) needs a “data-type” attribute. This value should be a comma delimited list of the validation rules to test against that input. The data-type attribute uses a library of validation rules to test the value of the input. As an example, if you have an email input, then the attribute should be set as “data-type= email’”.  If the email input is also a required field, add an attribute called “data-requiredfield” and the validator will check for input too.
+Any inputs inside the parent element that should be validated against the validator’s [internal library of validation rules](https://github.com/mosbymc/validator/wiki/Predefined-validation-rules) needs a “data-type” attribute. This value should be a comma delimited list of the validation rules to test against that input. The data-type attribute uses a library of validation rules to test the value of the input. As an example, if you have an email input, then the attribute should be set as “data-type= email’”.  If the email input is also a required field, add an attribute called “data-required” and the validator will check for input too.
 
-`<input type="text" id="zip" data-requiredfield data-type='zip' />`
+`<input type="text" id="zip" data-required data-type='zip' />`
+
+The above will work for text inputs, drop-down inputs as long as the default value equals zero, and radio button groups. In the case of radio buttons, it will validate that a value has been selected.
  
 When validating an input, if it is a required field, and it fails the required validation, no other rules will be tested against that particular input. Only if the field passes the required validation or if it isn’t a required field will the remaining rules be tested.
 
