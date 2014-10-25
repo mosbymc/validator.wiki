@@ -2,14 +2,14 @@
 
 If the form or input is displayed inside of a scrollable container like a modal or popup, an attribute called “data-modalid” can be added so that the validator listens to the scroll event of the modal in addition to window. The value should be set to the id of the popup container. This will ensure that the error messages’ locations are moved along with both the window and modal when scrolled. This will also stop displaying the error message div when the input is scrolled “above” or “below” the popup in the case of fixed position divs.
 
-    <input type="text" id="modalInput" data-type="name" data-modalid="modal" class="inputValidate"/>
+    <input type="text" id="modalInput" data-validationrules="name" data-modalid="modal" class="inputValidate"/>
  
 
 **Input success function**
 
 Like the form level validation, an input can have a success function called when it is successfully validated. Because the validator listens to the input event by default when validating a single input, the success function should be used with caution as the input could go in and out of a valid state while typing. To add a success function to an input give it an attribute called “data-inputaction” with the value being the string name of the function the validator should call; the same way as the formaction attribute.
 
-    <input type="text" id="name" data-type="name" data-inputaction="showElement" data-validateon="input" class="inputValidate"/>
+    <input type="text" id="name" data-validationrules="name" data-inputaction="showElement" data-validateon="input" class="inputValidate"/>
  
  
 **Removing error messages programmatically**
