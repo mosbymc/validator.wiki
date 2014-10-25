@@ -6,7 +6,7 @@ By default, the form will display all error message divs to the right of the inp
 
 If you want to change the placement of the error div, add an attribute called “data-location” to the input. The values can be: top, bottom, left, or right. The error message div is still placed in relation to the input, but it will on the corresponding side of that input. For left and right placements, if there is more than one validation rule that is failed, the error messages will be placed further out to the left or right respectively. For top and bottom, the errors will be stacked on top of each other in the appropriate direction.
 
-    <input type="text" id="bottom" data-location="bottom" data-type="phone" class="inputValidate"/>
+    <input type="text" id="bottom" data-location="bottom" data-validationrules="phone" class="inputValidate"/>
  
  
 **Display the error message on another element**
@@ -16,7 +16,7 @@ Occasionally, when using another library’s input widgets, two inputs will be u
 This functionality can also be used to change the location of the error message div even if there isn’t an overlayed element on top of it. If for some reason you want to display the error message somewhere else, just add the displayon attribute and give it the element and location (up or down) of the element it should display the error message on, and the validator will adjust the location accordingly.
 
     <dt><label for='lName'>Last Name: </label></dt>
-    <dd><input type='text' id='lName' size='20' title="Last Name" data-type="name" data-displayon="#lNamedisplayOn,down"/></dd>
+    <dd><input type='text' id='lName' size='20' title="Last Name" data-validationrules="name" data-displayon="#lNamedisplayOn,down"/></dd>
     <dt><label for="lNamedisplayOn">Last Name Error Here: </label></dt>
     <dd><input type="text" id="lNamedisplayOn"/></dd>
  
@@ -26,7 +26,7 @@ This functionality can also be used to change the location of the error message 
 
 By default, the error message div is placed 5 pixels away from whatever element it is displayed on.  To adjust the offset, add an attribute called “data-offset” to the input. The value should be the number of pixels you want to offset the div from the element where the error message div is being displayed. All subsequent error message divs for that input will continue to be displayed with that offset.
 
-    <input type="text" id="top" data-offsetwidth="100" data-offsetheight="50" data-type="phone" class="inputValidate"/>
+    <input type="text" id="top" data-offsetwidth="100" data-offsetheight="50" data-validationrules="phone" class="inputValidate"/>
 
 
 Continue to: **[Help Text](https://github.com/mosbymc/validator/wiki/Help-text)**
