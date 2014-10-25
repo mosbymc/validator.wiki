@@ -1,6 +1,10 @@
 **Custom validation rules**
 
-To add custom validation rules to an input, use the “data-customrules” attribute. This works the same way as the data-type attribute; it take a comma delimited list of custom validation function names, without the open/close parentheses, and tests the input against them. 
+To add custom validation rules to an input, use the “data-customrules” attribute. 
+
+    <input type='text' id='fName' data-location="left" data-customrules="customRuleExample"/>
+
+This works the same way as the data-type attribute; it take a comma delimited list of custom validation function names, without the open/close parentheses, and tests the input against them. 
 
 When calling the custom rule functions, three parameters will be passed to the function. The first parameter is the input currently being tested wrapped in a JQuery object. It does not need to be used or returned, but if your custom function is generic enough to be used on multiple inputs, then you can use the object without having to make a custom rule for each input. The second parameter is an object that represents the current state of validation for that input. Nothing needs or should be done with this parameter save returning it through the callback function. The last parameter is the callback function. 
 
