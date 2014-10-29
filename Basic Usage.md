@@ -1,5 +1,5 @@
 ##**Basic usage:**
-validator.js  runs off of data attributes and classes, so no programming is required unless you want to have a custom validation rule. Validating both the form and input level require many of the same attributes and classes, but there are a few distinctions.
+validator.js  runs off of data attributes and classes, so no programming is required unless you want to have a custom validation rule. Note, all inputs must have ids, as well as the parent "form" element. Validating both the form and input level require many of the same attributes and classes, but there are a few distinctions.
 
 ***
 
