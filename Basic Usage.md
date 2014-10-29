@@ -41,22 +41,13 @@ The input also requires the same data-type attribute as a form input requires an
     <fieldset id="form1" class="formValidate" data-formaction="submitThisForm">
 	    	<legend>Basic Form Validation</legend>
 	      	<dl align='left'>
-	      		<dt><label for='fName'>First Name: </label></dt>
-				<dd><input type='text' id='fName' title="First Name" size='20' data-required data-validationrules="phone" data-customrules="custom"/></dd>
-				<dt><label for='lName'>Last Name: </label></dt>
-				<dd><input type='text' id='lName' size='20' title="Last Name" data-required data-validationrules="name" data-customrules="notMark" data-displayon="#lNameDisplay,down"/></dd>
-				<dt><label for="lNameDisplay">Last Name Error Here: </label></dt>
-				<dd><input type="text" id="lNameDisplay" class="displaytest"/></dd>
-				<dt><label for="fv1homephone">Home Phone: </label></dt>
-				<dd><input type="text" id="fv1homephone" title="Home Phone" data-required data-validationrules="phone"/></dd>
-				<dt><label for="fv1email">Email: </label></dt>
-				<dd><input type="text" id="fv1email1" title="Email" data-required data-validationrules='email'/></dd>
-				<dt><label for="fv1password">Password: </label></dt>
-				<dd><span class="helptext hideMessage">Password must be at least 8 characters and include both upper and lower case letters and a number.</span>
-					<input type="text" id="fv1password1" title="Password" data-required data-validationrules="password" data-validateon="input"/></dd>
-				<dt><label for="repass1">Re-enter password: </label></dt>
-				<dd><input type="text" id="repass1" data-errorprefix="Password" data-required data-matchfield="fv1password1"/></dd>
-				<dt><input type="submit" id="form1Submit" value="Submit" data-form="form1"/></dt>
+	        <input type='text' id='fName' title="First Name" data-required data-validationrules="phone"/>
+		<input type='text' id='lName' data-required data-validationrules="name"/>
+		<input type="text" id="fv1homephone" data-required data-validationrules="phone"/>
+		<input type="text" id="fv1email1" data-required data-validationrules='email'/>
+		<input type="text" id="fv1password1" data-required data-validationrules="password"/>
+		<input type="text" id="repass1" data-errorprefix="Password" data-required/>
+		<input type="submit" id="form1Submit" value="Submit" data-form="form1"/>
 			</dl>
 		</fieldset>
 
