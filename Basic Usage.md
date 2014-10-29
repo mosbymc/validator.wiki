@@ -36,4 +36,57 @@ Validating a single input is similar to validating a form, except all attributes
 The input also requires the same data-type attribute as a form input requires and it is used in the same way. Supply a comma delimited list of the validation rules to test against, and on each input event for that element, it will be tested against whichever rules were specified. If multiple validation rules are specified, beyond required, and the input fails several of them, the error messages for each failed rule will be displayed.
 
 
+### Full example using a fieldset element as the "form"
+
+    <fieldset id="form1" class="formValidate" data-formaction="submitThisForm">
+	    	<legend>Basic Form Validation</legend>
+	      	<dl align='left'>
+	      		<dt><label for='fName'>First Name: </label></dt>
+				<dd><input type='text' id='fName' title="First Name" size='20' data-required data-validationrules="phone" data-customrules="custom"/></dd>
+				<dt><label for='lName'>Last Name: </label></dt>
+				<dd><input type='text' id='lName' size='20' title="Last Name" data-required data-validationrules="name" data-customrules="notMark" data-displayon="#lNameDisplay,down"/></dd>
+				<dt><label for="lNameDisplay">Last Name Error Here: </label></dt>
+				<dd><input type="text" id="lNameDisplay" class="displaytest"/></dd>
+				<dt><label for="fv1homephone">Home Phone: </label></dt>
+				<dd><input type="text" id="fv1homephone" title="Home Phone" data-required data-validationrules="phone"/></dd>
+				<dt><label for="fv1email">Email: </label></dt>
+				<dd><input type="text" id="fv1email1" title="Email" data-required data-validationrules='email'/></dd>
+				<dt><label for="fv1password">Password: </label></dt>
+				<dd><span class="helptext hideMessage">Password must be at least 8 characters and include both upper and lower case letters and a number.</span>
+					<input type="text" id="fv1password1" title="Password" data-required data-validationrules="password" data-validateon="input"/></dd>
+				<dt><label for="repass1">Re-enter password: </label></dt>
+				<dd><input type="text" id="repass1" data-errorprefix="Password" data-required data-matchfield="fv1password1"/></dd>
+				<dt><input type="submit" id="form1Submit" value="Submit" data-form="form1"/></dt>
+			</dl>
+		</fieldset>
+
+
+### Full example using an actual form element
+
+    <fieldset id="formValidate">
+			<form action="alert('validated');" id="testForm" class="formValidate hover">
+		    	<legend>Basic Form Validation</legend>
+		      	<dl align='left'>
+		      		<dt><label for='fv1fName'>First Name: </label></dt>
+					<dd><input type='text' id='fv1fName' title="First Name" size='20' data-required data-type="phone"/></dd>
+					<dt><label for='fv1lName'>Last Name: </label></dt>
+					<dd><input type='text' id='fv1lName' size='20' title="Last Name" data-required data-type="name"/></dd>
+					<dt><label for="fv1homephone">Home Phone: </label></dt>
+					<dd><input type="text" id="fv1homephone" title="Home Phone" data-required data-type="phone"/></dd>
+					<dt><label for="fv1cellNum2">Cell Phone: </label></dt>
+					<dd><input type="text" id="fv1cellNum2" title="Cell Phone" data-type="phone"/></dd>
+
+					<dt><label for="fv1zip">Zip: </label></dt>
+					<dd><input type="text" id="fv1zip1" title="Zip Code" data-required data-type='zip' /></dd>
+					<dt><label for="fv1email">Email: </label></dt>
+					<dd><input type="text" id="fv1email1" title="Email" data-required data-type='email'/></dd>
+
+					<dt><label for="fv1password">Password: </label></dt>
+					<dd><span class="helptext hideMessage">Password must be at least 8 characters and include both upper and lower case letters and a number.</span>
+						<input type="text" id="fv1password1" title="Password" data-required data-type="password" class="inputValidate" data-validateon="input"/></dd>
+					<dt><input type="submit" id="fv1groupSubmit" value="Submit"/></dt>
+				</dl>
+			</form>
+		</fieldset>
+
 Continue to: **[Error Message Display Options](https://github.com/mosbymc/validator/wiki/Error-message-display-options)**
