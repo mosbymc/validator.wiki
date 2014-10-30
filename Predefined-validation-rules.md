@@ -1,9 +1,25 @@
 validator.js has an internal library of predefined validation rules. These are all fairly generic rules that can be used to test fields that are commonly found on web forms. With the exception of applying a required rule to a field, which is done by adding data-required to the input, all predefined validation rules are added in a comma delimited list under the data-type attribute. Listed below are each of the rules and what they test against.
 
-    <input type="text" id="website" data-requiredfield data-validationrules="url"/>
+    <input type="text" id="website" data-requiredfield/>
+    <input type="text" id="website" data-validationrules="url"/>
+    <input type="text" id="website" data-min="200"/>
+    <input type="text" id="website" data-max="100000"/>
+    <input type="text" id="website" data-maxchecked="3"/>
+    <input type="text" id="website" data-minchecked="4"/>
+    <input type="text" id="website" data-matchfield="password"/>
 
 
 **data-required:** Returns true if the field is a non-empty string.
+
+**data-min:** Returns true if the minimum value specified by the attribute is met.
+
+**data-max:** Returns true if the maximum value specified by the attribute is not exceeded.
+
+**data-minchecked:** Returns true if at least n number of options are selected, as specified in the attribute.
+
+**data-maxchecked:** Returns true if no more than n number of options are selected as specified in the attribute.
+
+**data-matchfield:** Returns true if the input has the same value as another input. The other input's id should be the value of the attribute. 
 
 **email:** Returns true if the string entered has the general structure of an email.
 
