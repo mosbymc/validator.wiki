@@ -73,4 +73,5 @@ The input also requires the same data-type attribute as a form input requires an
 			</form>
 		</fieldset>
 
+
 Continue to: **[Error Message Display Options](https://github.com/mosbymc/validator/wiki/Error-message-display-options)**
