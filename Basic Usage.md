@@ -58,25 +58,15 @@ The input also requires the same data-type attribute as a form input requires an
 			<form action="alert('validated');" id="testForm" class="formValidate hover">
 		    	<legend>Basic Form Validation</legend>
 		      	<dl align='left'>
-		      		<dt><label for='fv1fName'>First Name: </label></dt>
-					<dd><input type='text' id='fv1fName' title="First Name" size='20' data-required data-type="phone"/></dd>
-					<dt><label for='fv1lName'>Last Name: </label></dt>
-					<dd><input type='text' id='fv1lName' size='20' title="Last Name" data-required data-type="name"/></dd>
-					<dt><label for="fv1homephone">Home Phone: </label></dt>
-					<dd><input type="text" id="fv1homephone" title="Home Phone" data-required data-type="phone"/></dd>
-					<dt><label for="fv1cellNum2">Cell Phone: </label></dt>
-					<dd><input type="text" id="fv1cellNum2" title="Cell Phone" data-type="phone"/></dd>
-
-					<dt><label for="fv1zip">Zip: </label></dt>
-					<dd><input type="text" id="fv1zip1" title="Zip Code" data-required data-type='zip' /></dd>
-					<dt><label for="fv1email">Email: </label></dt>
-					<dd><input type="text" id="fv1email1" title="Email" data-required data-type='email'/></dd>
-
-					<dt><label for="fv1password">Password: </label></dt>
-					<dd><span class="helptext hideMessage">Password must be at least 8 characters and include both upper and lower case letters and a number.</span>
-						<input type="text" id="fv1password1" title="Password" data-required data-type="password" class="inputValidate" data-validateon="input"/></dd>
-					<dt><input type="submit" id="fv1groupSubmit" value="Submit"/></dt>
-				</dl>
+			<input type='text' id='fv1fName' data-required data-type="phone"/>
+			<input type='text' id='fv1lName' data-required data-type="name"/>
+			<input type="text" id="fv1homephone" data-required data-type="phone"/>
+			<input type="text" id="fv1cellNum2" title="Cell Phone" data-type="phone"/>
+			<input type="text" id="fv1zip1" data-required data-type='zip' />
+			<input type="text" id="fv1email1" data-required data-type='email'/>
+			<input type="text" id="fv1password1" data-required/>
+			<input type="submit" id="fv1groupSubmit" value="Submit"/></dt>
+		        </dl>
 			</form>
 		</fieldset>
 
