@@ -59,6 +59,8 @@
 
 
 ####[CSS Classes](https://github.com/mosbymc/validator/wiki/CSS-validation-classes)
+**.validate** - Used on submit buttons for form validation. Needed for the validator to actual validate the form when the button is clicked.
+
 **.alignInput** - Used by the validator when the "groupByInput" class has been used to grouping the error messages at the input level.
  
 **.errorMessage** - Used by the validator on the basic fixed postioned error message divs.
