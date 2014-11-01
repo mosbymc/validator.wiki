@@ -18,9 +18,14 @@ By default, the validator will remove all error messages each time an input is v
 
     validator().removeErrors();
 
-Otherwise, you can pass in the id of the form or input element you want the validator to remove the errors from.
+If you would like to remove the errors from just one form, you can either pass in a CSS/JQuery selector, or a Jquery DOM object, and the removeErrors function will remove all errors from just that element.
 
-    validator().removeErrors("form1");
+    validator().removeErrors("#form1");
+
+or
+
+    var form = $("$form1");
+    validator().removeErrors(form);
 
 
 Continue to: **[Adding new event listeners](https://github.com/mosbymc/validator/wiki/Adding-new-event-listeners)**
