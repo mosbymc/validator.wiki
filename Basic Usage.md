@@ -50,7 +50,7 @@ The input also requires the same data-type attribute as a form input requires an
 		<input type="text" id="fv1email1" data-required data-validationrules='email'/>
 		<input type="text" id="fv1password1" data-required data-validationrules="password"/>
 		<input type="text" id="repass1" data-errorprefix="Password" data-required/>
-		<input type="submit" id="form1Submit" value="Submit" data-form="form1"/>
+		<input type="submit" id="form1Submit" value="Submit" class="validate"/>
 			</dl>
 		</fieldset>
 
