@@ -9,7 +9,7 @@ validator.js has an internal library of predefined validation rules. These are a
     <input type="text" id="website" data-matchfield="password"/>
 
 
-**data-required:** Returns true if the field is a non-empty string.
+**data-required:** For inputs and drop-down, returns true if the field is a non-empty string or not a string of just whitespaces. For radio buttons, returns true if an option has been selected.
 
 **data-min:** Returns true if the minimum value specified by the attribute is met.
 
