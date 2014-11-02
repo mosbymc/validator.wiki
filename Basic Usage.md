@@ -61,14 +61,14 @@ The input also requires the same data-type attribute as a form input requires an
 			<form action="alert('validated');" id="testForm" class="formValidate hover">
 		    	<legend>Basic Form Validation</legend>
 		      	<dl align='left'>
-			<input type='text' id='fv1fName' data-required data-type="phone"/>
-			<input type='text' id='fv1lName' data-required data-type="name"/>
-			<input type="text" id="fv1homephone" data-required data-type="phone"/>
-			<input type="text" id="fv1cellNum2" title="Cell Phone" data-type="phone"/>
-			<input type="text" id="fv1zip1" data-required data-type='zip' />
-			<input type="text" id="fv1email1" data-required data-type='email'/>
-			<input type="text" id="fv1password1" data-required/>
-			<input type="submit" id="fv1groupSubmit" value="Submit"/></dt>
+			  <input type='text' id='fv1fName' data-required data-type="phone"/>
+			  <input type='text' id='fv1lName' data-required data-type="name"/>
+			  <input type="text" id="fv1homephone" data-required data-type="phone"/>
+			  <input type="text" id="fv1cellNum2" title="Cell Phone" data-type="phone"/>
+			  <input type="text" id="fv1zip1" data-required data-type='zip' />
+			  <input type="text" id="fv1email1" data-required data-type='email'/>
+			  <input type="text" id="fv1password1" data-required/>
+			  <input type="submit" id="fv1groupSubmit" value="Submit"/></dt>
 		        </dl>
 			</form>
 		</fieldset>
