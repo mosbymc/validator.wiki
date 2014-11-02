@@ -42,36 +42,36 @@ The input also requires the same data-type attribute as a form input requires an
 ### Full example using a fieldset element as the "form"
 
     <fieldset id="form1" class="formValidate" data-formaction="submitThisForm">
-	    	<legend>Basic Form Validation</legend>
-	      	<dl align='left'>
-	        <input type='text' id='fName' title="First Name" data-required data-validationrules="phone"/>
-		<input type='text' id='lName' data-required data-validationrules="name"/>
-		<input type="text" id="fv1homephone" data-required data-validationrules="phone"/>
-		<input type="text" id="fv1email1" data-required data-validationrules='email'/>
-		<input type="text" id="fv1password1" data-required data-validationrules="password"/>
-		<input type="text" id="repass1" data-errorprefix="Password" data-required/>
-		<input type="submit" id="form1Submit" value="Submit" class="validate"/>
-			</dl>
-		</fieldset>
+      <legend>Basic Form Validation</legend>
+      <dl align='left'>
+        <input type='text' id='fName' title="First Name" data-required data-validationrules="phone"/>
+        <input type='text' id='lName' data-required data-validationrules="name"/>
+        <input type="text" id="fv1homephone" data-required data-validationrules="phone"/>
+        <input type="text" id="fv1email1" data-required data-validationrules='email'/>
+        <input type="text" id="fv1password1" data-required data-validationrules="password"/>
+        <input type="text" id="repass1" data-errorprefix="Password" data-required/>
+        <input type="submit" id="form1Submit" value="Submit" class="validate"/>
+      </dl>
+    </fieldset>
 
 
 ### Full example using an actual form element
 
     <fieldset id="formValidate">
-			<form action="alert('validated');" id="testForm" class="formValidate hover">
-		    	<legend>Basic Form Validation</legend>
-		      	<dl align='left'>
-			  <input type='text' id='fv1fName' data-required data-type="phone"/>
-			  <input type='text' id='fv1lName' data-required data-type="name"/>
-			  <input type="text" id="fv1homephone" data-required data-type="phone"/>
-			  <input type="text" id="fv1cellNum2" title="Cell Phone" data-type="phone"/>
-			  <input type="text" id="fv1zip1" data-required data-type='zip' />
-			  <input type="text" id="fv1email1" data-required data-type='email'/>
-			  <input type="text" id="fv1password1" data-required/>
-			  <input type="submit" id="fv1groupSubmit" value="Submit"/></dt>
-		        </dl>
-			</form>
-		</fieldset>
+      <form action="/validator/submitform" id="testForm" class="formValidate hover">
+        <legend>Basic Form Validation</legend>
+        <dl align='left'>
+          <input type='text' id='fv1fName' data-required data-type="phone"/>
+          <input type='text' id='fv1lName' data-required data-type="name"/>
+          <input type="text" id="fv1homephone" data-required data-type="phone"/>
+          <input type="text" id="fv1cellNum2" title="Cell Phone" data-type="phone"/>
+          <input type="text" id="fv1zip1" data-required data-type='zip' />
+          <input type="text" id="fv1email1" data-required data-type='email'/>
+          <input type="text" id="fv1password1" data-required/>
+          <input type="submit" id="fv1groupSubmit" value="Submit"/></dt>
+        </dl>
+      </form>
+    </fieldset>
 
 
 Continue to: **[Error Message Display Options](https://github.com/mosbymc/validator/wiki/Error-message-display-options)**
