@@ -15,7 +15,7 @@ Any inputs inside the parent element that should be validated against the valida
 
     <input type="text" id="zip" data-required data-validationrules='zip' />
 
-The data-required attribute will work for text inputs, drop-down inputs as long as the default value is an empty string, and radio button groups. In the case of radio buttons, it will validate that a value has been selected. There are a few other basic validation rules that the validator provides. They are discussed in more detail on the wiki page linked above.
+The data-required attribute will work for text inputs, drop-down inputs as long as the default value is an empty string or a string of whitespaces. It will also work for radio button groups to ensure an option has been selected. There are a few other basic validation rules that the validator provides. They are discussed in more detail on the wiki page linked above.
  
 When validating an input, if it is a required field, and it fails the required validation, no other rules will be tested against that particular input. Only if the field passes the required validation or if it isn't a required field will the remaining rules be tested.
 
