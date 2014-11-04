@@ -14,6 +14,10 @@ To make the error message only display when hovering over a specific input, add 
 You can also group all the errors in a statically placed div next to each input rather than have fixed positioned divs that “stack” out from the input in whatever direction is specified. To group errors by input, add a class to the parent container for form validation or the input for single input validation called “groupByInput”.
 
     <fieldset id="form1" class="formValidate groupByInput" data-formaction="submitThisForm">
+
+Grouping elements by input will also look for a "data-location" attribute on the form element you are using. This attribute can have the values of: right, left, top, or bottom. The attribute instructs the validator on where to place the new div with respect to the input. If left blank, the validator will default to the right.
+
+Note that when grouping errors by input, if the errros are displayed on the left or right of the input, they'll receive the class, "hInputGroup", and if they are displayed on the top or bottom on the input, they'll receive the class, "vInputGroup". As with all the class used in validator.css, these are yours to style, but they'll likely need more styling than most depending on the layout of your form/webpage.
  
  
 
