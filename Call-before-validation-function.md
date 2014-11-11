@@ -8,7 +8,7 @@ Or, if the function is namespaced inside of an object, you would set the value a
 
     <fieldset class="formValidate" data-beforevalidate="objectNamespace.functionName">
 
-Note that the validator will be able to execute any namespaced function as long as it is **not** inside of another function, but just a vanilla object.
+Note that the validator will be able to find and execute any namespaced function only as long as it is "publicly" accessible.
 
 If there is any work that needs to be done before the validator is run, it can be done in this function. When the before validate function is done running, callback with a value of true to continue validation or false and validation will not be run on the form.  This can be used as another way to dynamically turn off validation, but unlike removing the “validate” class, this can be non-deterministic as it can done at runtime after the action button has been clicked.
 
