@@ -25,6 +25,10 @@ validator.js has an internal library of predefined validation rules. These are a
 
 **name:** Returns true if the field contains only letters and at least four characters.
 
+**ssn:** Returns true if the field contains only numbers and hyphens and has the same format as a nine digit social security number.
+
+**uscurrency:** Returns true if the field contains only digits, decimals, commas, or the '$' symbol. While the '$' symbol, decimals, and commas are optional, they must be in the appropriate places.
+
 **phone:** Returns true if the field contains ten digits with each section of the phone number separated by "()", "-
 ", or " ".
 
