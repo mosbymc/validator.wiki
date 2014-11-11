@@ -6,7 +6,7 @@ If you would like to restrict the type of characters a user can type into an inp
 The validator will listen for the keypress event on that input and restrict or allow each character as it is typed by the user. When multiple values are used, the input character must pass all the restrictions or it will not be printed to the input.
 
 
-    <input type="text" id="zip" data-validationrules="zip" data-inputType="alphaNumeric"/>
+    <input type="text" data-validationrules="zip" data-inputType="alphaNumeric"/>
 
 ### Input types
 
