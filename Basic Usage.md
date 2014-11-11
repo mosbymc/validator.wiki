@@ -33,7 +33,7 @@ Or, if the function is namespaced inside of an object, you would set the value a
 
     <fieldset class="formValidate" data-formaction="objectNamespace.formSubmit">
 
-Note that the validator will be able to execute any namespaced function as long as it is not inside of another function, but just a vanilla object.
+Note that the validator will be able to find and execute any namespaced function only as long as it is "publicly" accessible.
 
 If you are using a true form element, then you don't need any data-attribute placed on the form for it to take action on successful validation. Just use the "action" property like you normally would and it will fire when the form has no errors.
 
