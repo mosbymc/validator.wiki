@@ -36,7 +36,7 @@ validator.js has an internal library of predefined validation rules. These are a
 
 **zip:** Returns true if there are five digits in the input.
 
-**date:** Returns true if value is a date comprised only of digits - American or European formats both accepted.
+**date:** Returns true if value is a date comprised only of digits - MM/DD/YYYY or DD/MM/YYYY formats both accepted.
 
 **url:** Returns true if the value has the same structure as a basic url.
 
