@@ -16,6 +16,8 @@
 
 **name:** Returns true if the field contains only letters and at least four characters.
 
+**uscurrency:** Returns true if the field contains only digits, decimals, commas, or the '$' symbol. While the '$' symbol, decimals, and commas are optional, they must be in the appropriate places.
+
 **phone:** Returns true if the field contains ten digits with each section of the phone number separated by "()", "-
 ", or " ".
 
