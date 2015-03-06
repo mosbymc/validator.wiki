@@ -12,9 +12,21 @@
 ####[Predefined Validation Rules](https://github.com/mosbymc/validator/wiki/Predefined-validation-rules)
 **data-required:** Returns true if the field is a non-empty string for drop-downs and text inputs. Returns true if a value has been selected for radio button groups.
 
+**data-min:** Returns true if the minimum value specified by the attribute is met.
+
+**data-max:** Returns true if the maximum value specified by the attribute is not exceeded.
+
+**data-minchecked:** Returns true if at least n number of options are selected, as specified in the attribute.
+
+**data-maxchecked:** Returns true if no more than n number of options are selected as specified in the attribute. Each checkbox in the group requires an attribute called "data-checkboxgroup" with the shared value.
+
+**data-matchfield:** Returns true if the input has the same value as another input. The other input's id should be the value of the attribute. Each checkbox in the group requires an attribute called "data-checkboxgroup" with the shared value.
+
 **email:** Returns true if the string entered has the general structure of an email.
 
 **name:** Returns true if the field contains only letters and at least four characters.
+
+**ssn:** Returns true if the field contains only numbers and hyphens and has the same format as a nine digit social security number.
 
 **uscurrency:** Returns true if the field contains only digits, decimals, commas, or the '$' symbol. While the '$' symbol, decimals, and commas are optional, they must be in the appropriate places.
 
