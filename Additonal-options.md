@@ -16,16 +16,16 @@ Like the form level validation, an input can have a success function called when
 
 By default, the validator will remove all error messages each time an input is validated, and only display the errors for which the input failed validation. However, you may want to remove validation errors when a user action takes place that should reset the validation or makes the validation moot; like when closing a modal that has failed validation. In this case, call the validator function “removeErrors”. If no parameter is passed in, the validator will remove all error messages from the body of the document. 
 
-    validator().removeErrors();
+    validator.removeErrors();
 
 If you would like to remove the errors from just one form, you can either pass in a CSS/JQuery selector, or a Jquery DOM object, and the removeErrors function will remove all errors from just that element.
 
-    validator().removeErrors("#form1");
+    validator.removeErrors("#form1");
 
 or
 
     var form = $("$form1");
-    validator().removeErrors(form);
+    validator.removeErrors(form);
 
 
 Continue to: **[Adding new event listeners](https://github.com/mosbymc/validator/wiki/Adding-new-event-listeners)**
