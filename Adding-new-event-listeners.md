@@ -1,4 +1,4 @@
-## Initializing the validator with additional events
+## Wiring the validator to listen for additional events
 When initialized, by default, the validator will listen for the input event on dom inputs for single input validation. If you would like to have the validator listen to other events for validating a single input, you simply need to pass an array of the event types to the validator upon initialization like so:
 `validator.setAdditionalEvents(["change"])`
 
