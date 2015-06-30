@@ -1,5 +1,5 @@
 ##Public functions
-**validator.setAdditionalEvents()** - [Initializing the validator](https://github.com/mosbymc/validator/wiki/Validator-Initilization)
+**validator.setAdditionalEvents()** - [Initializing the validator](https://github.com/mosbymc/validator/wiki/Adding-new-event-listeners)
 
 **validator.removeErrors()** - [Removing error message programmatically](https://github.com/mosbymc/validator/wiki/Additonal-options)
 
