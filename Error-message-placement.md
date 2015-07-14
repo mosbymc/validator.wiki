@@ -17,10 +17,12 @@ Because the dynamically added inputs used by widgets don’t usually have an id,
 
 This functionality can also be used to change the location of the error message div even if there isn’t an overlayed element on top of it. If for some reason you want to display the error message somewhere else, just add the displayon attribute and give it the element and location (up or down) of the element it should display the error message on, and the validator will adjust the location accordingly.
 
+In the HTML snippet below, the "Last Name" input will be validated, but any validation errors will be displayed on the "displayHere" input.
+
     <dt><label for='lName'>Last Name: </label></dt>
     <dd><input type='text' data-validationrules="name" data-displayon="#lNamedisplayOn,down"/></dd>
-    <dt><label for="lNamedisplayOn">Last Name Error Here: </label></dt>
-    <dd><input type="text" id="lNamedisplayOn"/></dd>
+    <dt><label for="displayHere">Last Name Error Here: </label></dt>
+    <dd><input type="text" id="displayHere"/></dd>
  
  
 
