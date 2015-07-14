@@ -2,7 +2,7 @@
 
 To add custom validation rules to an input, use the “data-customrules” attribute. The value should be a comma delimited list of functions for the validator to call when validating the specific input. 
 
-    <input type='text' data-customrules="customRuleExample"/>
+    <input type='text' data-customrules="customRuleExample1,customRuleExample2"/>
 
 Or, if the function is namespaced inside of an object, you would set the value as:
 
