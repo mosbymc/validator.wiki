@@ -10,23 +10,23 @@ Or, if the function is namespaced inside of an object, you would set the value a
 
 This works the same way as the data-type attribute; it take a comma delimited list of custom validation function names, without the open/close parentheses, and tests the input against them. Note that the validator will be able to find and execute any namespaced function only as long as it is "publicly" accessible.
 
-When calling the custom rule functions, three parameters will be passed to the function. The first parameter is the input currently being tested wrapped in a JQuery object. It does not need to be used or returned, but if your custom function is generic enough to be used on multiple inputs, then you can use the object without having to make a custom rule for each input. The second parameter is an object that represents the current state of validation for that input. Nothing needs or should be done with this parameter save returning it through the callback function. The last parameter is the callback function. 
+When calling the custom rules, the validator will pass the context as the input element that is currently being validated. That means that the keyword "this" will refer to the input element. The validator will also pass a single parameter, a callback into the validator to be used once your custom function has completed.
 
-After your custom rule tests the input, use the callback function to return to the validator. The callback function takes two parameters. The first parameter should be an object specifying if the input passed the validation rule, and if not what the error message to be displayed is. It can optionally take in a width parameter if you want to change it from its default value. If the input passed the custom validation rule, no message or width is required. The second parameter is a validation state for the input that was passed into your custom rule.
+After your custom rule tests the input, use the callback function to return to the validator. The callback should be passed on object specifying if the input is valid for that function, and custom message to display if its not valid, and an optional width value for the width of the error span/div to change it from the default width.
 
-    function customRuleExample(obj, vState, callback) {
+    function customRuleExample(callback) {
        try {
-          if (obj.val().length < 1) {
-             callback({ valid: false, message: "Failed custom rule.", width: 150 }, vState);
+          if ($(this).val().length < 1) {  //fails validation, passing back all parameters including the width param
+             callback({ valid: false, message: "Failed custom rule.", width: 150 });
           }
           else {
-             callback({ valid: true }, vState);
+             callback({ valid: true });  //passed validation, only need to pass back "valid" param inside object
           }
        }
        catch {
-          callback({valid: false, message: "Failed validation"}, vState);)
+          callback({valid: false, message: "Failed validation"});
     }
 
-Note the logic is wrapped in a try catch for the custom validation rule. I highly recommend doing this for all custom validation rules where there's a chance for exceptions. Although the validator can catch an exception thrown in a synchronous custom rule, an asynchronous rule is another matter. Another reason for handling your own exceptions, even in a synchronous function is that you may wish to handle it differently than the validator. The validator fails the input for validation on all rules that throw exceptions, however, you may not want that default behavior or you may want to give a more specific error message when it happens.
+Note the logic is wrapped in a try catch for the custom validation rule. I highly recommend doing this for all custom validation rules where there's a chance for exceptions. Although the validator can catch an exception thrown in a synchronous custom rule, an asynchronous rule is another matter. Since it's impossible for the validatior to know whether a custom function is synchronous or asynchronous beforehand, and you may want a exceptions in a different manner than the validator, make sure to wrap all code that can potentially fail in a try/catch.
 
 Continue to: **[Restricting character input](https://github.com/mosbymc/validator/wiki/Restricting-input-characters)**
