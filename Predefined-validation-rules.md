@@ -23,8 +23,6 @@ validator.js has an internal library of predefined validation rules. These are a
 
 **email:** Returns true if the string entered has the general structure of an email.
 
-**name:** Returns true if the field contains only letters and at least four characters.
-
 **ssn:** Returns true if the field contains only numbers and hyphens and has the same format as a nine digit social security number.
 
 **uscurrency:** Returns true if the field contains only digits, decimals, commas, or the '$' symbol. While the '$' symbol, decimals, and commas are optional, they must be in the appropriate places.
