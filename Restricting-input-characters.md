@@ -22,10 +22,6 @@ The validator will listen for the keypress event on that input and restrict or a
 
 **nonAlphaNumeric:** - All special characters are allowed.
 
-**printable:** - All printable characters are allowed.
-
-**printableNonNumeric:** - All printable characters with the exception of numbers are allowed.
-
 **shortDate:** - All numbers, hyphen, decimal, and backslash are allowed.
 
 **longDate:** - All english uppercase and lowercase characters, numbers, decimal, and comma are allowed.
