@@ -1,6 +1,8 @@
 Because validator.js runs off classes and attributes, there are several CSS class definitions that need to be added to the website for the validator to properly display certain DOM elements. The file validator.css defines all the classes that are used by the validator, whether for functionality or just decoration.
 
-Feel free to add styles to any of the class definitions in validator.css, but do not remove any of the existing ones. Any classes that do not have any styles applied to them are used solely for decorative purposes.
+However, all class definitions are the barest possible so anyone using the validator can define their own style. For instance, using the validator.css file, even though an invalid input will be marked as such, no styling is applied by the class definition. Feel free to add styles to any of the class definitions in validator.css, but do not remove any of the existing ones. Any classes that do not have any styles applied to them are used solely for decorative purposes.
+
+If you would prefer to start with some styling applied to the classes and then change it later, use the file "forms.css" as it has style applied to all the class definitions.
 
 Below are the list of the classes contained in the validator.css file.
 
