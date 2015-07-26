@@ -12,19 +12,19 @@ This works the same way as the data-type attribute; it take a comma delimited li
 
 When calling the custom rules, the validator will pass the context as the input element that is currently being validated. That means that the keyword "this" will refer to the input element. The validator will also pass a single parameter, a callback into the validator to be used once your custom function has completed.
 
-After your custom rule tests the input, use the callback function to return to the validator. The callback should be passed on object specifying if the input is valid for that function, and custom message to display if its not valid, and an optional width value for the width of the error span/div to change it from the default width.
+After your custom rule tests the input, use the callback function to return to the validator. The callback should be passed three parameters. The is a required boolean that denotes whether or not the input passed or failed validation for the function. The second and third parameters are only used if the input failed validation. The second parameter is the error message that you want to be displayed next to the input, and the third parameter specifies the width of the error span to display. Supplying the third parameter is optional and will override the default width of 200 pixels.
 
     function customRuleExample(callback) {
        try {
           if ($(this).val().length < 1) {  //fails validation, passing back all parameters including the width param
-             callback({ valid: false, message: "Failed custom rule.", width: 150 });
+             callback(false, "Failed custom rule.", 150);
           }
           else {
-             callback({ valid: true });  //passed validation, only need to pass back "valid" param inside object
+             callback(true);  //passed validation, only need to pass back "valid" param inside object
           }
        }
        catch {
-          callback({valid: false, message: "Failed validation"});
+          callback(false, "Failed validation");
     }
 
 Note the logic is wrapped in a try catch for the custom validation rule. I highly recommend doing this for all custom validation rules where there's a chance for exceptions. Although the validator can catch an exception thrown in a synchronous custom rule, an asynchronous rule is another matter. Since it's impossible for the validatior to know whether a custom function is synchronous or asynchronous beforehand, and you may want a exceptions in a different manner than the validator, make sure to wrap all code that can potentially fail in a try/catch.
