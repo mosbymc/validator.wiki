@@ -59,9 +59,7 @@
 
 **alphaNumeric:** - All english uppercase and lowercase characters and numbers are allowed.
 
-**shortDate:** - All numbers, hyphen, decimal, and backslash are allowed.
-
-**longDate:** - All english uppercase and lowercase characters, numbers, decimal, and comma are allowed.
+**date:** - All numbers, hyphen, decimal, and backslash are allowed.
 
 
 ***
