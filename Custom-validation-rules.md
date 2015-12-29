@@ -12,7 +12,7 @@ This works the same way as the data-type attribute; it take a comma delimited li
 
 When calling the custom rules, the validator will pass the context as the input element that is currently being validated. That means that the keyword "this" will refer to the input element. The validator will also pass a single parameter, a callback into the validator to be used once your custom function has completed.
 
-After your custom rule tests the input, use the callback function to return to the validator. The callback should be passed three parameters. The is a required boolean that denotes whether or not the input passed or failed validation for the function. The second and third parameters are only used if the input failed validation. The second parameter is the error message that you want to be displayed next to the input, and the third parameter specifies the width of the error span to display. Supplying the third parameter is optional and will override the default width of 200 pixels.
+After your custom rule tests the input, use the callback function to return to the validator. The callback should be passed up to three parameters. The first is a required boolean that denotes whether or not the input passed or failed validation for the function. The second and third parameters are only used if the input failed validation. The second parameter is the error message that you want to be displayed next to the input, and the third parameter specifies the width of the error span to display. Supplying the third parameter is optional and will override the default width of 200 pixels.
 
     function customRuleExample(callback) {
        try {
