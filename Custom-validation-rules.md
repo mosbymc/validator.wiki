@@ -8,6 +8,8 @@ Or, if the function is namespaced inside of an object, you would set the value a
 
     <input type='text' data-customrules="objectNamespace.customRuleExample"/>
 
+The custom validation rule can also be inside of a function object and the validator can call it as well as long as it is reachable from the window level. However, I'd recommend not doing this as the validator must actually call the function object first in order to get a reference to it so it can access the actual validation rule. This will result in all the code inside the function object executing. If the function object just returns an object with attributes/methods on it and doesn't actually execute any code, then you shouldn't have a problem. Nonetheless, even though the validator would be able to find and execute any function declared inside a function object, it's a practice I'd recommend against.
+
 This works the same way as the data-type attribute; it take a comma delimited list of custom validation function names, without the open/close parentheses, and tests the input against them. Note that the validator will be able to find and execute any namespaced function only as long as it is "publicly" accessible.
 
 When calling the custom rules, the validator will pass the context as the input element that is currently being validated. That means that the keyword "this" will refer to the input element. The validator will also pass a single parameter, a callback into the validator to be used once your custom function has completed.
