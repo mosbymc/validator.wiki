@@ -14,12 +14,12 @@ If there is any work that needs to be done before the validator is run, it can b
 
 The call before validation functionality works just like the custom rule functionality. Like the custom rules, the call before validation function will take in three parameters. The first is the form element currently being validated wrapped in a JQuery object. This parameter is for your use should you need the form object inside the function. The second parameter is the options that have been set on your form for validation and need to be left untouched and returned to the validator in the callback function. The last parameter is the callback function and should be used to return to the validator.
 
-The callback function takes three parameters when you’re ready to return to the validator. The first is a boolean used to indicate if the validation should proceed. The second and third parameters are the form element and options that were passed to your call before function.
+The callback function takes two parameters when you’re ready to return to the validator. The first is a boolean used to indicate if the validation should proceed. The second parameter is the form element was passed to your call before function.
 
 
-    function callBeforeExample(form, options, callback) {
+    function callBeforeExample(callback) {
        alert("Call before validating");
-       callback(true, form, options);
+       callback(true, form);
     }
 
 Continue to: **[Validation completed event](https://github.com/mosbymc/validator/wiki/Validation-completed-event)**
