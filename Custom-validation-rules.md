@@ -27,6 +27,6 @@ After your custom rule tests the input, use the callback function to return to t
           callback(false, "Failed validation");
     }
 
-Note the logic is wrapped in a try catch for the custom validation rule. I highly recommend doing this for all custom validation rules where there's a chance for exceptions. Although the validator can catch an exception thrown in a synchronous custom rule, an asynchronous rule is another matter. Since it's impossible for the validatior to know whether a custom function is synchronous or asynchronous beforehand, and you may want a exceptions in a different manner than the validator, make sure to wrap all code that can potentially fail in a try/catch.
+Note the logic is wrapped in a try catch for the custom validation rule. I highly recommend doing this for all custom validation rules where there's a chance for exceptions. Although the validator can catch an exception thrown in a synchronous custom rule, an asynchronous rule is another matter. Since it's impossible for the validatior to know whether a custom function is synchronous or asynchronous beforehand, and you may want to handle exceptions in a different manner than the validator, make sure to wrap all code that can potentially fail in a try/catch.
 
 Continue to: **[Restricting character input](https://github.com/mosbymc/validator/wiki/Restricting-input-characters)**
