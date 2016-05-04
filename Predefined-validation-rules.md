@@ -1,5 +1,5 @@
 validator.js has an internal library of predefined validation rules. These are all fairly generic rules that can be used to test fields that are commonly found on web forms. With the exception of applying a required rule to a field, which is done by adding data-required to the input, all predefined validation rules are added in a comma delimited list under the data-type attribute. Listed below are each of the rules and what they test against.
-
+```html
     <input type="text" data-requiredfield/>
     <input type="text" data-validationrules="url"/>
     <input type="text" data-min="200"/>
@@ -7,7 +7,7 @@ validator.js has an internal library of predefined validation rules. These are a
     <input type="text" data-maxchecked="3"/>
     <input type="text" data-minchecked="4"/>
     <input type="text" data-matchfield="password"/>
-
+```
 
 **data-required:** For inputs and drop-down, returns true if the field is a non-empty string or not a string of just whitespaces. For radio buttons, returns true if an option has been selected.
 
