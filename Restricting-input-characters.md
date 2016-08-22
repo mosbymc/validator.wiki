@@ -1,6 +1,6 @@
 ### Input Character Filters
 
-If you would like to restrict the type of characters a user can type into an input, add a data-attribute called "data-inputtype" to the input element. The possible values of data-inputtype are: numeric, integer, positiveInt, nonNumeric, alphaNumeric, printable, printableNonNumeric, phone, shortDate, and longDate. Multiple restriction types can be use in conjunction if delimited by a comma. 
+If you would like to restrict the type of characters a user can type into an input, add a data-attribute called "data-inputtype" to the input element. The possible values of data-inputtype are: numeric, integer, positiveInt, nonNumeric, alphaNumeric, printable, printableNonNumeric, phone, shortDate, and longDate. Multiple restriction types can be use in conjunction if delimited by a comma, however when using multiple character restrictions, be careful not to have to opposing restrictions used, like: numeric and nonNumeric.
 
 
 The validator will listen for the keypress event on that input and restrict or allow each character as it is typed by the user. When multiple values are used, the input character must pass all the restrictions or it will not be printed to the input.
