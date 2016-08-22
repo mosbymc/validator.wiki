@@ -17,11 +17,11 @@
 
 **data-max:** Returns true if the maximum value specified by the attribute is not exceeded.
 
-**data-minchecked:** Returns true if at least n number of options are selected, as specified in the attribute.
+**data-minchecked:** Returns true if at least n number of options are selected, as specified in the attribute. Each checkbox in the group requires an attribute called "data-checkboxgroup" with the shared value.
 
 **data-maxchecked:** Returns true if no more than n number of options are selected as specified in the attribute. Each checkbox in the group requires an attribute called "data-checkboxgroup" with the shared value.
 
-**data-matchfield:** Returns true if the input has the same value as another input. The other input's id should be the value of the attribute. Each checkbox in the group requires an attribute called "data-checkboxgroup" with the shared value.
+**data-matchfield:** Returns true if the input has the same value as another input. The other input's id should be the value of the attribute.
 
 #### data-validationrules values:
 
